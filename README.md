@@ -12,6 +12,7 @@
 <p align="center">
   <a href="https://registry.modelcontextprotocol.io/v0/servers?search=md.larand/booking"><img src="https://img.shields.io/badge/MCP%20Registry-md.larand%2Fbooking%201.1.0-C0182A" alt="MCP Registry: md.larand/booking 1.1.0"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-555" alt="License: MIT"></a>
+  <a href="https://glama.ai/mcp/connectors/md.larand/booking"><img src="https://glama.ai/mcp/connectors/md.larand/booking/badges/score.svg" alt="La Rând MCP connector – tool definition quality and endpoint health on Glama"></a>
 </p>
 
 <p align="center">
