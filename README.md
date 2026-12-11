@@ -10,6 +10,11 @@
 </p>
 
 <p align="center">
+  <a href="https://registry.modelcontextprotocol.io/v0/servers?search=md.larand/booking"><img src="https://img.shields.io/badge/MCP%20Registry-md.larand%2Fbooking%201.1.0-C0182A" alt="MCP Registry: md.larand/booking 1.1.0"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-555" alt="License: MIT"></a>
+</p>
+
+<p align="center">
   <code>https://larand.md/mcp</code> · Streamable HTTP · no sign-in · read only
 </p>
 
