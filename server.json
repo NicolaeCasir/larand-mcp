@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "md.larand/booking",
+  "title": "La Rând",
+  "description": "Find beauty salons in Moldova: services, prices, real free times, reviews and a booking link.",
+  "version": "1.1.0",
+  "websiteUrl": "https://larand.md/asistenti-ai",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://larand.md/mcp"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://larand.md/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/NicolaeCasir/larand-mcp",
+    "source": "github"
+  }
+}

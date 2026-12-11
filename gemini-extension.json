@@ -1,0 +1,10 @@
+{
+  "name": "la-rand",
+  "version": "1.1.0",
+  "description": "Find beauty and wellness salons in Moldova, see real prices and free times, and get a booking link to confirm on larand.md.",
+  "mcpServers": {
+    "la-rand": {
+      "httpUrl": "https://larand.md/mcp"
+    }
+  }
+}
