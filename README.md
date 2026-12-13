@@ -14,6 +14,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-555" alt="License: MIT"></a>
   <a href="https://glama.ai/mcp/connectors/md.larand/booking"><img src="https://glama.ai/mcp/connectors/md.larand/booking/badges/score.svg" alt="La Rând MCP connector – tool definition quality and endpoint health on Glama"></a>
   <a href="https://lobehub.com/mcp/nicolaecasir-larand-mcp"><img src="https://lobehub.com/badge/mcp/nicolaecasir-larand-mcp" alt="La Rând on the LobeHub MCP Marketplace"></a>
+  <a href="https://mcpservers.org/servers/nicolaecasir/larand-mcp"><img src="https://mcpservers.org/badge.svg" alt="Listed on mcpservers.org"></a>
 </p>
 
 <p align="center">
@@ -154,6 +155,7 @@ A typical flow: `search_salons` → `get_salon` → `get_free_times` → `prepar
 - Privacy policy: [larand.md/confidentialitate](https://larand.md/confidentialitate)
 - Terms: [larand.md/termeni](https://larand.md/termeni)
 - Support: [larand.md/suport](https://larand.md/suport)
+- For AI agents: [larand.md/llms.txt](https://larand.md/llms.txt), a plain-text summary of the site
 - MCP Registry: `md.larand/booking`
 
 ## License
